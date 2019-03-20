@@ -27,15 +27,15 @@ In **Gradient** mode, a user can threshold only one property.
    2. **Thresholding Properties:**<br>
 Using the range sliders to control the range of threshold for each property. 
 
-   3. **Opacity:**
+   3. **Opacity:**<br>
 The heat slider controls the opacity of the heatmap layer.<br>
 The cover slider controls the opacity of the cover layer.<br> 
 **Layers Structure:**<br>
-**top**<br>
--------------- heatmap layer<br>
--------------- cover layer<br>
--------------- slide layer<br>
-**bottom**
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**top**<br>
+&nbsp;&nbsp;&nbsp;&nbsp;-------------- heatmap layer<br>
+&nbsp;&nbsp;&nbsp;&nbsp;-------------- cover layer<br>
+&nbsp;&nbsp;&nbsp;&nbsp;-------------- slide layer<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**bottom**
 
 <br><img src='https://github.com/SBU-BMI/Nanoborb/blob/develop/helper/heatmap_img/6.png' width='600'/>
 
