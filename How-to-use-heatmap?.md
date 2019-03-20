@@ -1,13 +1,17 @@
-
 ### Open a Heatmap JSON file:
 1. Open nanoborb apps.
+
 2. Open a slide.
    1. Select `File` on the tool bar(top-left) and click on `Open` menu and open `slide selection window`.
 <br><img src='https://github.com/SBU-BMI/Nanoborb/blob/develop/helper/heatmap_img/1.png' width='300'/>
    2. On `slide selection window`, select a slide to open. User can use `Files of Types` select to filter slide type.
-<br><img src='https://github.com/SBU-BMI/Nanoborb/blob/develop/helper/heatmap_img/2.png' width='300'/>
-3. Select a data JSON File.   
+<br><img src='https://github.com/SBU-BMI/Nanoborb/blob/develop/helper/heatmap_img/2.png' width='500'/>
 
+3. Select a data JSON File.   
+   1. click on `heatmap` icon to open `heatmap selection window`.
+<br><img src='https://github.com/SBU-BMI/Nanoborb/blob/develop/helper/heatmap_img/3.png' width='500'/>
+   2. On `heatmap selection window`, select a Heatmap JSON file to open Heatmap for the current silde.
+<br><img src='https://github.com/SBU-BMI/Nanoborb/blob/develop/helper/heatmap_img/4.png' width='500'/>
 ### Operation on Heatmap:
 1. 
 
