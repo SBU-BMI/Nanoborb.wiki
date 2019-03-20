@@ -2,8 +2,8 @@
 ### Open a Heatmap JSON file:
 1. Open nanoborb apps.
 2. Open a slide.
-![Open a slide](https://github.com/SBU-BMI/Nanoborb/blob/develop/helper/heatmap_img/1.png "Open a slide")
-<img src='https://github.com/SBU-BMI/Nanoborb/blob/develop/helper/heatmap_img/1.png' width='100' height='100'/>
+<br><img src='https://github.com/SBU-BMI/Nanoborb/blob/develop/helper/heatmap_img/1.png' width='300'/>
+<br><img src='https://github.com/SBU-BMI/Nanoborb/blob/develop/helper/heatmap_img/2.png' width='300'/>
 3. Select a data JSON File.   
 
 ### Operation on Heatmap:
