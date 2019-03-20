@@ -13,7 +13,7 @@
    2. On `heatmap selection window`, select a Heatmap JSON file to open Heatmap for the current silde.
 <br><img src='https://github.com/SBU-BMI/Nanoborb/blob/develop/helper/heatmap_img/4.png' width='500'/>
 
-## Introduction Of Heatmap View :
+## Introduction Of Heatmap View
 There are 6 tools on the toolbar at the top-left of the viewer.<br>
 From left to right, the tools are `Heatmap controls`, `Magnifier`, `Measurement Tool`, `Side-by-side Viewer`, `Annotation Viewer`, and `Bug Report`.
 <br><img src='https://github.com/SBU-BMI/Nanoborb/blob/develop/helper/heatmap_img/5.png' width='500'/>
@@ -50,6 +50,6 @@ The cover slider controls the opacity of the cover layer.<br>
 **6. Bug Report**
 
 
-### OTHERS
+## OTHERS
 **[Heatmap Data Description](https://docs.google.com/document/d/1ckiwENsYIq1t7585Y6fxixXukVxAvoEwi0B6qp4QT88/edit?usp=sharing)**<br>
 **[Heatmap Data Converter](https://github.com/camicroscope/Distro/wiki/How-to-use-convert_heatmaps.js-converting-Heatmap-Data)** # convert quip2.0 heatmap to quip3.0 heatmap.
