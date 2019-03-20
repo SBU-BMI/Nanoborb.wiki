@@ -1,4 +1,4 @@
-## Open a Heatmap JSON file:
+## Open a Heatmap JSON file
 **1. Open nanoborb apps.**
 
 **2. Open a slide.**
