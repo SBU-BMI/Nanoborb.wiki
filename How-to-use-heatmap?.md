@@ -12,7 +12,15 @@
 <br><img src='https://github.com/SBU-BMI/Nanoborb/blob/develop/helper/heatmap_img/3.png' width='500'/>
    2. On `heatmap selection window`, select a Heatmap JSON file to open Heatmap for the current silde.
 <br><img src='https://github.com/SBU-BMI/Nanoborb/blob/develop/helper/heatmap_img/4.png' width='500'/>
+
+### Introduction Of Heatmap View :
+There are 6 tools on the toolbar at the top-left of the viewer.<br>
+From left to right, the tools are `Heatmap controls`, `Magnifier`, `Measurement Tool`, `Side-by-side Viewer`, `Annotation Viewer`, and `Bug Report`.
+<br><img src='https://github.com/SBU-BMI/Nanoborb/blob/develop/helper/heatmap_img/5.png' width='500'/>
+
 ### Operation on Heatmap:
+
+
 1. 
 
 
