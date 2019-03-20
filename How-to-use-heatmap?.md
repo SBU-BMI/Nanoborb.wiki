@@ -20,10 +20,22 @@ From left to right, the tools are `Heatmap controls`, `Magnifier`, `Measurement 
 
 ## Operation on Heatmap:
 **1. Heatmap Control**
+   1. **Mode:** there are **Binal** and **Gradient** modes.<br> 
+In **Binal** mode, a user can threshold properties by the combination.<br>
+In **Gradient** mode, a user can threshold only one property.
+
+   2. **Thresholding Properties:** 
+   3. **Opacity:**
+
+<br><img src='https://github.com/SBU-BMI/Nanoborb/blob/develop/helper/heatmap_img/6.png' width='500'/>
 **2. Magnifier**
-**3. Measument Tool**
+
+**3. Measurement Tool**
+
 **4. Side-By-Side Viewer**
-**5. Anotation**
+
+**5. Annotation**
+
 **6. Bug Report**
 
 
