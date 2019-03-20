@@ -49,6 +49,7 @@ The cover slider controls the opacity of the cover layer.<br>
 
 **6. Bug Report**
 
+###TODO screen record
 
 ## OTHERS
 **[Heatmap Data Description](https://docs.google.com/document/d/1ckiwENsYIq1t7585Y6fxixXukVxAvoEwi0B6qp4QT88/edit?usp=sharing)**<br>
