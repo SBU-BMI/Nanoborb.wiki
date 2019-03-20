@@ -2,7 +2,7 @@
 ### Open a Heatmap JSON file:
 1. Open nanoborb apps.
 2. Open a slide.
-![Open a slide](https://photos.app.goo.gl/pEfRhMeZSUPyANSd8 "Open a slide")
+![Open a slide](/helper/heatmap_img/1.png "Open a slide")
 3. Select a data JSON File.   
 
 ### Operation on Heatmap:
