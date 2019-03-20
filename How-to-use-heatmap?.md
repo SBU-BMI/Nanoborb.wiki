@@ -5,18 +5,18 @@
    1. Select `File` on the tool bar(top-left) and click on `Open` menu and open `slide selection window`.
 <br><img src='https://github.com/SBU-BMI/Nanoborb/blob/develop/helper/heatmap_img/1.png' width='300'/>
    2. On `slide selection window`, select a slide to open. User can use `Files of Types` select to filter slide type.
-<br><img src='https://github.com/SBU-BMI/Nanoborb/blob/develop/helper/heatmap_img/2.png' width='500'/>
+<br><img src='https://github.com/SBU-BMI/Nanoborb/blob/develop/helper/heatmap_img/2.png' width='650'/>
 
 **3. Select a data JSON File.**   
    1. click on `heatmap` icon to open `heatmap selection window`.
-<br><img src='https://github.com/SBU-BMI/Nanoborb/blob/develop/helper/heatmap_img/3.png' width='500'/>
+<br><img src='https://github.com/SBU-BMI/Nanoborb/blob/develop/helper/heatmap_img/3.png' width='650'/>
    2. On `heatmap selection window`, select a Heatmap JSON file to open Heatmap for the current silde.
-<br><img src='https://github.com/SBU-BMI/Nanoborb/blob/develop/helper/heatmap_img/4.png' width='500'/>
+<br><img src='https://github.com/SBU-BMI/Nanoborb/blob/develop/helper/heatmap_img/4.png' width='650'/>
 
 ## Introduction Of Heatmap View
 There are 6 tools on the toolbar at the top-left of the viewer.<br>
 From left to right, the tools are `Heatmap controls`, `Magnifier`, `Measurement Tool`, `Side-by-side Viewer`, `Annotation Viewer`, and `Bug Report`.
-<br><img src='https://github.com/SBU-BMI/Nanoborb/blob/develop/helper/heatmap_img/5.png' width='500'/>
+<br><img src='https://github.com/SBU-BMI/Nanoborb/blob/develop/helper/heatmap_img/5.png' width='650'/>
 
 ## Operation on Heatmap:
 **1. Heatmap Control**
@@ -37,7 +37,7 @@ The cover slider controls the opacity of the cover layer.<br>
 &nbsp;&nbsp;&nbsp;&nbsp;-------------- slide layer<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**bottom**
 
-<br><img src='https://github.com/SBU-BMI/Nanoborb/blob/develop/helper/heatmap_img/6.png' width='600'/>
+<br><img src='https://github.com/SBU-BMI/Nanoborb/blob/develop/helper/heatmap_img/6.png' width='650'/>
 
 **2. Magnifier**
 
