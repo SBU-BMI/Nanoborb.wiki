@@ -24,10 +24,21 @@ From left to right, the tools are `Heatmap controls`, `Magnifier`, `Measurement 
 In **Binal** mode, a user can threshold properties by the combination.<br>
 In **Gradient** mode, a user can threshold only one property.
 
-   2. **Thresholding Properties:** 
-   3. **Opacity:**
+   2. **Thresholding Properties:**<br>
+Using the range sliders to control the range of threshold for each property. 
 
-<br><img src='https://github.com/SBU-BMI/Nanoborb/blob/develop/helper/heatmap_img/6.png' width='500'/>
+   3. **Opacity:**
+the heat slider controls the opacity of the heatmap layer 
+the cover slider controls the opacity of the cover layer 
+**Layers Structure:**
+**top**
+-------------- heatmap layer
+-------------- cover layer
+-------------- slide layer
+**bottom**
+
+<br><img src='https://github.com/SBU-BMI/Nanoborb/blob/develop/helper/heatmap_img/6.png' width='600'/>
+
 **2. Magnifier**
 
 **3. Measurement Tool**
