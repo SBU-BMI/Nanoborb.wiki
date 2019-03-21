@@ -51,6 +51,10 @@ The cover slider controls the opacity of the cover layer.<br>
 
 ###TODO screen record
 
+## Sample Data for Heatmap
+[Sample Heatmap JSON File](https://drive.google.com/file/d/14kdQxZrdwEp8pc1ttpIt9QcQD2uPljIb/view?usp=sharing)
+[Sample Slide](https://drive.google.com/file/d/1I31PVhe-F2U0jiPfNkUa7lmYA_poKHZp/view?usp=sharing)
+
 ## OTHERS
 **[Heatmap Data Description](https://docs.google.com/document/d/1ckiwENsYIq1t7585Y6fxixXukVxAvoEwi0B6qp4QT88/edit?usp=sharing)**<br>
 **[Heatmap Data Converter](https://github.com/camicroscope/Distro/wiki/How-to-use-convert_heatmaps.js-converting-Heatmap-Data)** # convert quip2.0 heatmap to quip3.0 heatmap.
