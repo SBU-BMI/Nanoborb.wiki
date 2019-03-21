@@ -52,7 +52,7 @@ The cover slider controls the opacity of the cover layer.<br>
 ###TODO screen record
 
 ## Sample Data for Heatmap
-[Sample Heatmap JSON File](https://drive.google.com/file/d/14kdQxZrdwEp8pc1ttpIt9QcQD2uPljIb/view?usp=sharing)
+[Sample Heatmap JSON File](https://drive.google.com/file/d/14kdQxZrdwEp8pc1ttpIt9QcQD2uPljIb/view?usp=sharing)<br>
 [Sample Slide](https://drive.google.com/file/d/1I31PVhe-F2U0jiPfNkUa7lmYA_poKHZp/view?usp=sharing)
 
 ## OTHERS
